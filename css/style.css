@@ -34,16 +34,6 @@ input {
     border-radius: 4px;
 }
 
-.captcha-container {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-}
-
-#captchaImage {
-    height: 50px;
-}
-
 button {
     padding: 10px;
     background-color: #bb2639;
@@ -56,3 +46,4 @@ button {
 button:hover {
     background-color: #a01f2e;
 }
+
